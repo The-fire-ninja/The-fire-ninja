@@ -15,3 +15,5 @@
     <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=6n843s21msbc374podu7hvgut&cover_image=true&theme=default&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false">
   </a>
 </p>
+
+<svg width="10" height="10" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" aria-labelledby="cardTitle" role="img">
