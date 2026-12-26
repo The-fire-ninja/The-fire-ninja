@@ -1,4 +1,4 @@
-I haven't coded in so long, its also almost 2 am. yikes?
+<p align=center> I haven't coded in so long, its also almost 2 am. yikes?</sup>
 
 <p align=center> Hello, i'm S or wil, or you can just call me my skin name!</sup>
 
