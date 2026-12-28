@@ -1,12 +1,17 @@
 
 <p align=center> 🔥 </sup>
 
-<p align=center> Hello, i'm S or wil, or you can just call me my skin name!</sup>
+<p align=center> Hello, i'm Kai or Wil, or you can just call me my skin name!</p>
 
-<p align=center>thats really all for now once I get the motivation to re-teach myself how to do this</sup>
+<p align=center> I don't roleplay unless i'm messing around..Don't expect me to be in 'character'
+ </p>
+<p align=center>  (all the skins I use are normally how I see myself / kin)  </p>
+<p align=center> - </p>
+
+<p align=center> You can normally find me at spawn or the lego area ! Feel free to interact via whispers + C * H ! </p>
 
 
-<p align=center> This is only ever for ponytown!</sup>
+<p align=center> This is only ever for ponytown!  </p>
 
 
 <p align="center">
