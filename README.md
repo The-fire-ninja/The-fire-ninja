@@ -5,7 +5,7 @@
 
 <p align=center> I don't roleplay unless i'm messing around..Don't expect me to be in 'character'
  </p>
-<p align=center>  (all the skins I use are normally how I see myself / kin)  </p>
+<p align=center>  (all the skins I use are normally how I see myself / fictionkin)  </p>
 <p align=center> - </p>
 
 <p align=center> You can normally find me at spawn or the lego area ! Feel free to interact via whispers + C * H ! </p>
